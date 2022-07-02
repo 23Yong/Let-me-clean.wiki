@@ -1,5 +1,9 @@
 Welcome to the Let-me-clean wiki!
 
+# Java Coding Convention
+- 기본적인 java coding convention은 구글 스타일을 따른다.
+    - https://google.github.io/styleguide/javaguide.html
+
 # 커밋 메세지 규칙
 1. 제목 맨앞에 이슈번호 #1 붙이기
 2. 제목과 본문을 한 줄 띄워 분리하기
